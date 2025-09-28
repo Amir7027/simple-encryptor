@@ -31,6 +31,14 @@ MANIFEST
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
+# PyInstaller build folders
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
 
 # Installer logs
 pip-log.txt
